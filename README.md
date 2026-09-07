@@ -213,12 +213,7 @@ When a URL is submitted to `/shorten`, the application generates a random short 
 
 When a shortened URL is requested, the application searches PostgreSQL using the short code. If a matching record is found, the API returns an HTTP redirect to the original URL.
 
-## Future Improvements
 
-Possible improvements for a production version include:
-
-- URL expiration
-- Click analytics
 - Rate limiting
 - Custom short codes
 - Authentication
